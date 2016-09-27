@@ -1,5 +1,6 @@
 Welcome to the mynotes wiki!
 # notes for git
+<prv>
 ssh-keygen -t rsa -C "wanghui@gsafety.com"
 测试：ssh -T git@github.com
 git config –global user.name "wanghui"
@@ -55,3 +56,4 @@ You can initialize this repository with code from a Subversion, Mercurial, or TF
 1. git remote rm origin
 2. git remote add origin git@github.com:yuquan0821/demo.git
 3. git push origin 
+</prv>
